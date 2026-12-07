@@ -2,6 +2,6 @@
 Type=Application
 Name=gotify-dunst
 Exec=/usr/lib/gotify-dunst/main.py
-Icon=gotify
+Icon=gotify-notification
 # Hide application from user menu
 NoDisplay=true
