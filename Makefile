@@ -23,3 +23,5 @@ install:
 	install gotify-notification-96.png $(DESTDIR)$(PREFIX)/share/icons/hicolor/96x96/apps/gotify-notification.png
 	install -d $(DESTDIR)$(PREFIX)/share/icons/hicolor/128x128/apps/
 	install gotify-notification-128.png $(DESTDIR)$(PREFIX)/share/icons/hicolor/128x128/apps/gotify-notification.png
+	install -d $(DESTDIR)$(PREFIX)/share/icons/hicolor/512x512/apps/
+	install gotify-notification-512.png $(DESTDIR)$(PREFIX)/share/icons/hicolor/512x512/apps/gotify-notification.png
