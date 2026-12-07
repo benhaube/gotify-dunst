@@ -5,7 +5,7 @@
 
 ## Intro
 
-This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from @ztpnk [gotify-dunst](https://github.com/ztpnk/gotify-dunst). I have changed the Python script, `main.py`, to make notifications with a priority > 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the currernt Gotify notification icon from the [gotify/logo](https://github.com/gotify/logo) repository; in addition to adding a `512x512` icon.
+This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from @ztpnk's [`gotify-dunst`](https://github.com/ztpnk/gotify-dunst). I have changed the Python script, `main.py`, to make notifications with a priority > 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the current Gotify notification icon from the [`gotify/logo`](https://github.com/gotify/logo) repository; in addition to adding a `512x512` icon.
 
 ## Features
 
@@ -16,24 +16,27 @@ This is a simple script for receiving [Gotify](https://github.com/gotify/server)
 
 ## Installation
 
-### Debian (Ubuntu, Mint, etc.)
+### Debian / Ubuntu
 
-```bash
+``` bash
 sudo apt install git make libnotify-bin python3-websocket
-git clone https://github.com/ztpnk/gotify-dunst
+git clone https://github.com/benhaube/gotify-dunst
 cd gotify-dunst
 sudo make install
 ```
 
-### Arch (Manjaro)
+### Fedora / RHEL
 
-```bash
-yay -S gotify-dunst-git
+``` bash
+sudo dnf install git make libnotify python3-websocket-client
+git clone https://github.com/benhaube/gotify-dunst
+cd gotify-dunst
+sudo make install
 ```
 
 ## Usage
 
-1. Run `systemctl --user enable --now gotify-dunst.service` (**no sudo**)
+1. Run `systemctl --user enable --now gotify-dunst.service` _(**no sudo**)_
 2. Open `~/.config/gotify-dunst/gotify-dunst.conf` in your favorite text editor. Modify the domain to your instance of Gotify and modify the token to a client token you get from the Gotify web app.
 3. Run `systemctl --user restart gotify-dunst.service`.
 4. (optionally) You can check the status of the service with `systemctl --user status gotify-dunst.service`.
