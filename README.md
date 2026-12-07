@@ -1,11 +1,11 @@
 <p align="center">
-    <img alt="Gotify notification logo" src="gotify-notification-128.png">
+    <img alt="Gotify notification logo" src="gotify-notification-512.png" width="256" height="256">
 </p>
 <h1 align="center">gotify-dunst</h1>
 
 ## Intro
 
-This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from @ztpnk [gotify-dunst](https://github.com/ztpnk/gotify-dunst). I have changed the Python script, `main.py`, to make notifications with a priority > 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the currernt Gotify notification icon from the [gotify/logo](https://github.com/gotify/logo) repository.
+This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from @ztpnk [gotify-dunst](https://github.com/ztpnk/gotify-dunst). I have changed the Python script, `main.py`, to make notifications with a priority > 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the currernt Gotify notification icon from the [gotify/logo](https://github.com/gotify/logo) repository; in addition to adding a `512x512` icon.
 
 ## Features
 
