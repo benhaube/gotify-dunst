@@ -2,7 +2,7 @@
     <img alt="Gotify notification logo" src="gotify-notification-512.png" width="300" height="300">
 </p>
 <p align="center">
-    <img srd="https://img.shields.io/github/license/benhaube/gotify-dunst?label=License&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Fblob%2Fmaster%2FLICENSE">
+    <img src="https://img.shields.io/github/license/benhaube/gotify-dunst?label=License&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Fblob%2Fmaster%2FLICENSE">
     &nbsp;
     <img src="https://img.shields.io/github/v/tag/benhaube/gotify-dunst?label=Release&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst">
     &nbsp;
