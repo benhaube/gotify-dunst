@@ -8,7 +8,7 @@
 </p>
 <h1 align="center">gotify-dunst</h1>
 
-This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from the [`gotify-dunst`](https://github.com/ztpnk/gotify-dunst) repo by, @zeitpunk. I have changed the Python script, `main.py`, to make notifications with a priority &GreaterEqual; 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the current Gotify notification icon from the [`gotify/logo`](https://github.com/gotify/logo) repository; in addition to adding a `512x512` icon.
+This is a simple script for receiving [Gotify](https://github.com/gotify/server) messages on a Linux Desktop via [dunst](https://dunst-project.org/). Forked from the [`gotify-dunst`](https://github.com/ztpnk/gotify-dunst) repo by, @ztpnk. I have changed the Python script, `main.py`, to make notifications with a priority &GreaterEqual; 7 have a "normal" priority in the desktop environment. This allows them to still time out instead of remain on your screen until you dismiss them manually. Also, I have changed the notification icon to match the current Gotify notification icon from the [`gotify/logo`](https://github.com/gotify/logo) repository; in addition to adding a `512x512` icon.
 
 ## Features
 
