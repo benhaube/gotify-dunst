@@ -2,11 +2,17 @@
     <img alt="Gotify notification logo" src="gotify-notification-512.png" width="300" height="300">
 </p>
 <p align="center">
-    <img src="https://img.shields.io/github/license/benhaube/gotify-dunst?label=License&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Fblob%2Fmaster%2FLICENSE">
+    <a href="https://github.com/benhaube/gotify-dunst/blob/master/LICENSE">
+        <img src="https://img.shields.io/github/license/benhaube/gotify-dunst?label=License&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Fblob%2Fmaster%2FLICENSE">
+    </a>
     &nbsp;
-    <img src="https://img.shields.io/github/v/tag/benhaube/gotify-dunst?label=Release&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst">
+    <a href="https://github.com/benhaube/gotify-dunst/releases/latest">
+        <img src="https://img.shields.io/github/v/tag/benhaube/gotify-dunst?label=Release&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst">
+    </a>
     &nbsp;
-    <img src="https://img.shields.io/github/v/tag/gotify/server?label=Gotify&link=https%3A%2F%2Fgithub.com%2Fgotify%2Fserver">
+    <a href="https://github.com/gotify/server/">
+        <img src="https://img.shields.io/github/v/tag/gotify/server?label=Gotify&link=https%3A%2F%2Fgithub.com%2Fgotify%2Fserver">
+    </a>
 </p>
 <h1 align="center">gotify-dunst</h1>
 
